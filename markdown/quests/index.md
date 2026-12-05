@@ -12,7 +12,5 @@ In that spirit, I am making a list of quests for myself.
 
 1. Health: BMI <= 24.9 + athletic physique
 2. Health: Run a 5K
-3. Programming: Get fluent at writing Rust without the usage of AI
-4. Programming: Land a small, non-trivial patch in the linux kernel
-5. Hardware: Learn physics, electrical and electronics engineering - build my own robot
-6. Math: Master Linear Algebra
+3. Programming: Contribute to the Linux kernel
+
