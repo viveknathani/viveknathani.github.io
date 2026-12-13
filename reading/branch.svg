@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 230">
+  <defs>
+    <path id="leaf" d="M0 0C-4-10-24-24-48-16C-38-13-37-7-29-3C-19 2-10 2 0 0Z"/>
+    <path id="vein" d="M0 0C-16-5-30-13-44-15" fill="none" stroke="#626849" stroke-opacity=".38" stroke-width=".8"/>
+  </defs>
+  <g fill="none" stroke="#77795b" stroke-linecap="round">
+    <path d="M437 2C364 24 325 65 269 90C210 116 155 98 106 121C82 132 64 141 38 144" stroke-width="2.2"/>
+    <path d="M349 51C338 84 327 109 293 129C272 142 254 149 233 176M283 84C263 74 240 67 218 56M211 104C177 97 154 77 130 67M154 106C143 127 117 146 91 157M313 118C317 138 306 158 295 169" stroke-width="1.2"/>
+  </g>
+  <g fill="#a6ad86">
+    <g transform="translate(76 138) rotate(-8) scale(1.15 .95)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(152 106) rotate(38) scale(.95)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(218 56) rotate(32) scale(.74 .85)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(343 70) rotate(-76) scale(.9 .86)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(316 119) rotate(-95) scale(.85 .9)"><use href="#leaf"/><use href="#vein"/></g>
+  </g>
+  <g fill="#89936d">
+    <g transform="translate(112 148) rotate(-31) scale(.8 1)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(173 105) rotate(-30) scale(.92 .85)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(270 78) rotate(24) scale(1 .95)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(320 69) rotate(14) scale(.94 .9)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(259 151) rotate(-20) scale(.86 .83)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(367 39) rotate(7) scale(.72 .74)"><use href="#leaf"/><use href="#vein"/></g>
+  </g>
+  <g fill="#b5b99a">
+    <g transform="translate(134 71) rotate(26) scale(.87 .82)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(297 126) rotate(-31) scale(.81 .8)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(249 159) rotate(-60) scale(.85 1)"><use href="#leaf"/><use href="#vein"/></g>
+    <g transform="translate(280 177) rotate(-13) scale(.57 .62)"><use href="#leaf"/><use href="#vein"/></g>
+  </g>
+</svg>

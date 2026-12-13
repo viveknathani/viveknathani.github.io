@@ -227,7 +227,16 @@ fn write_document(
             .unwrap_or(""),
     );
     let tags = tag_html(&tags(document));
-    let page = PAGE_TEMPLATE
+    let template = if document
+        .metadata
+        .get("layout")
+        .is_some_and(|layout| layout == "reading")
+    {
+        READING_TEMPLATE
+    } else {
+        PAGE_TEMPLATE
+    };
+    let page = template
         .replace("{{TITLE}}", &title)
         .replace("{{TYPE}}", markdown_type)
         .replace("{{TAGS}}", &tags)
@@ -307,6 +316,23 @@ const PAGE_TEMPLATE: &str = r#"<!DOCTYPE html>
 {{BODY}}
     <p></p>
     <a href="/"><- back to home</a>
+  </main>
+</body>
+</html>
+"#;
+
+const READING_TEMPLATE: &str = r#"<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>viveknathani - {{TITLE}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="/theme.css">
+  <link rel="stylesheet" href="/reading/sheets.css">
+</head>
+<body class="reading">
+  <main>
+{{BODY}}
   </main>
 </body>
 </html>

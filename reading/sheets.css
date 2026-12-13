@@ -1,0 +1,154 @@
+.reading {
+  background: #f8f5f0;
+  color: #202020;
+  font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;
+}
+
+.reading main {
+  max-width: 1020px;
+  padding: 80px 44px 72px;
+}
+
+.reading h1 {
+  position: relative;
+  margin: 0 0 38px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.reading-branch {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: clamp(148px, 29vw, 346px);
+  height: auto;
+  pointer-events: none;
+}
+
+.reading-stack {
+  position: relative;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.reading-stack li {
+  --sheet: #f2d2d5;
+  --tilt: 0.26deg;
+  --offset: -2px;
+  --edge: 0px;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  align-items: center;
+  padding: 24px 30px;
+  min-height: 108px;
+}
+
+.reading-stack li::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 calc(-1 * var(--edge)) -6px;
+  background: var(--sheet);
+  transform: translateX(var(--offset)) rotate(var(--tilt));
+}
+
+.reading-stack li:nth-child(5n + 2) {
+  --sheet: #d9ddc8;
+  --tilt: -0.39deg;
+  --offset: 3px;
+  --edge: 5px;
+}
+
+.reading-stack li:nth-child(5n + 3) {
+  --sheet: #faebcb;
+  --tilt: 0.13deg;
+  --offset: -4px;
+  --edge: -2px;
+}
+
+.reading-stack li:nth-child(5n + 4) {
+  --sheet: #f2bda3;
+  --tilt: 0.35deg;
+  --offset: 1px;
+  --edge: -4px;
+}
+
+.reading-stack li:nth-child(5n + 5) {
+  --sheet: #d5d9c4;
+  --tilt: -0.28deg;
+  --offset: 4px;
+  --edge: 3px;
+}
+
+.reading-stack .book {
+  padding-right: 28px;
+}
+
+.reading-stack h2 {
+  margin: 0 0 4px;
+  font-size: clamp(1.15rem, 2.15vw, 1.7rem);
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+}
+
+.reading-stack p,
+.reading-stack a {
+  line-height: 1.5;
+}
+
+.reading-stack p {
+  margin: 0;
+}
+
+.book-details {
+  border-left: 1px solid #20202042;
+  padding-left: 28px;
+  font-size: 0.92rem;
+}
+
+.book-details p + p {
+  margin-top: 4px;
+}
+
+.book-details .rating {
+  font-weight: 700;
+}
+
+.reading-stack a {
+  color: #17476a;
+}
+
+@media (max-width: 640px) {
+  .reading main {
+    padding: 68px 21px 38px;
+  }
+
+  .reading h1 {
+    margin-bottom: 30px;
+  }
+
+  .reading-stack li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 18px 18px 20px;
+    min-height: 0;
+  }
+
+  .reading-stack li::before {
+    inset: 0 calc(var(--edge) * -0.5) -4px;
+    transform: translateX(calc(var(--offset) * 0.5)) rotate(calc(var(--tilt) * 0.7));
+  }
+
+  .reading-stack .book,
+  .book-details {
+    padding: 0;
+  }
+
+  .book-details {
+    border: 0;
+  }
+}
