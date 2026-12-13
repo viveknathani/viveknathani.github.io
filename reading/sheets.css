@@ -110,14 +110,6 @@
   font-size: 0.92rem;
 }
 
-.book-details p + p {
-  margin-top: 4px;
-}
-
-.book-details .rating {
-  font-weight: 700;
-}
-
 .reading-stack a {
   color: #17476a;
 }
