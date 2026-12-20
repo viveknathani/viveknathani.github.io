@@ -4,6 +4,8 @@ title: wishlist
 
 # wishlist
 
+A constantly evolving list of things I would love to own.
+
 1. a pair of 7.5 kg dumbbells
 1. the art of computer programming (TAOCP), volume 1
 1. spider-man comics
