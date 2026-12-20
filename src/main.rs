@@ -6,7 +6,7 @@ use std::{
     path::{Path, PathBuf},
 };
 
-const MARKDOWN_TYPES: &[&str] = &["blog", "notes", "software", "systems", "quests", "oss"];
+const MARKDOWN_TYPES: &[&str] = &["blog", "notes", "software", "systems", "quests", "oss", "wishlist"];
 
 const TAG_COLORS: &[&str] = &[
     "#e7ceceff",
