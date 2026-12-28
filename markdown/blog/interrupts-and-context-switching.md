@@ -47,11 +47,7 @@ I have also been reconsidering my relationship with money. I remain fairly ambit
 
 I also don't think a good life is something we should exclusively plan for in the future. It is easy to imagine that life will become considerably better once we reach a certain financial milestone, acquire a particular skill, or accomplish something professionally. But there is merit in making the ordinary days good too. After all, most of our lives will be made up of rather ordinary days.
 
-I want to have an interesting career, work on difficult problems, build wealth, be physically fit, maintain meaningful relationships, and occasionally read about something that has absolutely no commercial relevance.
+I want to have an interesting career, work on difficult problems, build wealth, be physically fit, maintain meaningful relationships, and occasionally read about something that has absolutely no commercial relevance. Wanting it all is tough. Perhaps that is a worthwhile optimisation problem in itself.
 
-I don't think these ambitions are contradictory. In fact, I think they complement each other rather well. A good life is not necessarily one in which we have fewer things to do, but one in which the things we do collectively make us happier, healthier, and more interesting people.
-
-Perhaps that is a worthwhile optimisation problem in itself.
-
-- Vivek
+Vivek
 
