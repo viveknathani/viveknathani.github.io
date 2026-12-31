@@ -2,10 +2,14 @@
 title: problems worth solving
 date: 2026-12-31
 tags: software, AI, hardware, life
-draft: true
 »»»
 
 # problems worth solving
+
+<figure style="margin: 1em 0;">
+  <img src="/images/bell-labs-unix.png" alt="Ken Thompson and Dennis Ritchie working at a computer at Bell Labs">
+  <figcaption><em><a href="https://www.nokia.com/bell-labs/about/dennis-m-ritchie/picture.html?utm_source=chatgpt.com">Ken Thompson and Dennis Ritchie at Bell Labs, 1972. The early days of Unix.</a></em></figcaption>
+</figure>
 
 Hello hello! They say that December is the weekend of the year. We’re doing some reflecting over this weekend.
 
